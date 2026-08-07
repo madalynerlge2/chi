@@ -1,7 +1,3 @@
-package main
+package chi
 
-import "fmt"
-
-func main() {
-	fmt.Println("Hello, Bounty Hunter!")
-}
+// This file intentionally left minimal — the bountied fix is in mux.go SubRoute().
